@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ✏️ UPRAV: jména -->
+  <title>Karolína & Jaroslav · Svatba</title>
+  <meta name="description" content="Svatba Karolíny a Jaroslava – program, místo, ubytování a potvrzení účasti.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="#top" class="nav-logo">K&nbsp;&amp;&nbsp;J</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="#program">Program</a></li>
+      <li><a href="#misto">Místo</a></li>
+      <li><a href="#ubytovani">Ubytování</a></li>
+      <li><a href="#info">Info</a></li>
+      <li><a href="#rsvp" class="nav-cta">Potvrdit účast</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== ÚVOD ===================== -->
+  <header id="top" class="hero">
+    <div class="hero-inner">
+      <p class="hero-pre">Bereme se!</p>
+      <!-- ✏️ UPRAV: jména -->
+      <h1 class="hero-names">Karolína <span>&amp;</span> Jaroslav</h1>
+      <div class="divider"><span>✦</span></div>
+      <!-- ✏️ UPRAV: datum a místo -->
+      <p class="hero-date">Sobota 31. července 2027</p>
+      <p class="hero-place">Stodola Borohrádek</p>
+
+      <!-- ✏️ UPRAV: datum a čas obřadu ve formátu RRRR-MM-DDTHH:MM -->
+      <div class="countdown" data-date="2027-07-31T14:00">
+        <div><span id="cd-days">–</span><small>dní</small></div>
+        <div><span id="cd-hours">–</span><small>hodin</small></div>
+        <div><span id="cd-mins">–</span><small>minut</small></div>
+      </div>
+
+      <a href="#rsvp" class="btn">Potvrdit účast</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== POZVÁNÍ ===================== -->
+    <section class="section intro">
+      <p class="lead">
+        Budeme moc rádi, když tento den strávíte s námi.
+        Na této stránce najdete vše podstatné – kdy a kde to bude, jak se tam dostat,
+        kde přespat a co si vzít na sebe.
+      </p>
+      <!-- ✏️ UPRAV: termín pro potvrzení -->
+      <p class="note">Prosíme o potvrzení účasti do <strong>15. června 2027</strong>.</p>
+    </section>
+
+    <!-- ===================== PROGRAM ===================== -->
+    <section id="program" class="section">
+      <h2>Program dne</h2>
+      <div class="divider"><span>✦</span></div>
+      <!-- ✏️ UPRAV: časy a body programu (řádky můžeš přidávat i mazat) -->
+      <ol class="timeline">
+        <li><time>13:30</time><div><h3>Příjezd hostů</h3><p>Uvítací drink před stodolou.</p></div></li>
+        <li><time>14:00</time><div><h3>Obřad</h3><p>Venku u stodoly (za deště uvnitř).</p></div></li>
+        <li><time>14:45</time><div><h3>Gratulace a společné focení</h3><p></p></div></li>
+        <li><time>16:00</time><div><h3>Svatební hostina</h3><p>Ve stodole.</p></div></li>
+        <li><time>18:00</time><div><h3>Krájení dortu a první tanec</h3><p></p></div></li>
+        <li><time>19:00</time><div><h3>Volná zábava</h3><p>Hudba, tanec a raut až do rána.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ===================== MÍSTO ===================== -->
+    <section id="misto" class="section alt">
+      <h2>Místo konání</h2>
+      <div class="divider"><span>✦</span></div>
+      <div class="grid-2">
+        <div class="card">
+          <!-- ✏️ UPRAV: název, adresa, doprava -->
+          <h3>Stodola Borohrádek</h3>
+          <p><!-- ✏️ UPRAV: doplň ulici a číslo -->Borohrádek, 517 24</p>
+          <p><strong>Autem:</strong> parkování přímo u stodoly. Borohrádek leží mezi Hradcem Králové a Kostelcem nad Orlicí.</p>
+          <p><strong>Vlakem:</strong> stanice Borohrádek na trati Hradec Králové – Choceň. Kdo dá vědět předem, pro toho dojedeme.</p>
+          <!-- ✏️ UPRAV: odkaz na mapy.cz nebo Google Maps -->
+          <a class="btn btn-outline" href="https://mapy.cz/?q=Borohr%C3%A1dek" target="_blank" rel="noopener">Otevřít v mapě</a>
+        </div>
+        <div class="map">
+          <!-- ✏️ UPRAV: v Google Maps → Sdílet → Vložit mapu → zkopíruj adresu ze src="..." sem -->
+          <iframe title="Mapa"
+            src="https://www.google.com/maps?q=Borohr%C3%A1dek&z=14&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== UBYTOVÁNÍ ===================== -->
+    <section id="ubytovani" class="section">
+      <h2>Ubytování</h2>
+      <div class="divider"><span>✦</span></div>
+      <!-- ✏️ UPRAV: ubytování (karty můžeš přidávat i mazat) -->
+      <div class="grid-3">
+        <div class="card">
+          <h3>Přímo u stodoly</h3>
+          <p>Máme zarezervované pokoje pro rodinu a blízké přátele. Dáme vědět osobně.</p>
+        </div>
+        <div class="card">
+          <h3>Penzion U Lípy</h3>
+          <p>5 minut pěšky. Při rezervaci uveďte heslo „svatba“.</p>
+          <a href="#" target="_blank" rel="noopener">Web penzionu →</a>
+        </div>
+        <div class="card">
+          <h3>Hotel Náměstí</h3>
+          <p>V centru obce, 10 minut autem. Odvoz zajistíme.</p>
+          <a href="#" target="_blank" rel="noopener">Web hotelu →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRAKTICKÉ INFO ===================== -->
+    <section id="info" class="section alt">
+      <h2>Praktické informace</h2>
+      <div class="divider"><span>✦</span></div>
+      <!-- ✏️ UPRAV: texty -->
+      <div class="grid-2">
+        <div class="card">
+          <h3>Dress code</h3>
+          <p>Letní elegance. Obřad je venku na trávě, takže dámy možná ocení širší podpatek. Bílou prosím nechte nevěstě. 🙂</p>
+        </div>
+        <div class="card">
+          <h3>Dary</h3>
+          <p>Největším darem je pro nás vaše přítomnost. Pokud nás přesto chcete obdarovat, budeme rádi za příspěvek na svatební cestu.</p>
+        </div>
+        <div class="card">
+          <h3>Děti</h3>
+          <p>Děti jsou vítány. Bude pro ně připravený dětský koutek s hlídáním.</p>
+        </div>
+        <div class="card">
+          <h3>Fotky</h3>
+          <p>Během obřadu prosíme o odložení telefonů – fotí náš fotograf. Pak foťte, co hrdlo ráčí!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RSVP ===================== -->
+    <section id="rsvp" class="section">
+      <h2>Potvrzení účasti</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="lead">Dejte nám prosím vědět do 15. června 2027.</p>
+
+      <!-- ✏️ UPRAV: místo VAS_FORMSPREE_ID vlož ID formuláře z formspree.io (viz NAVOD.md) -->
+      <form class="rsvp" action="https://formspree.io/f/VAS_FORMSPREE_ID" method="POST">
+        <label>Jméno a příjmení
+          <input type="text" name="jmeno" required autocomplete="name">
+        </label>
+        <label>E-mail nebo telefon
+          <input type="text" name="kontakt" required>
+        </label>
+
+        <fieldset>
+          <legend>Přijdete?</legend>
+          <label class="radio"><input type="radio" name="ucast" value="Ano" required> Ano, rád/a přijdu</label>
+          <label class="radio"><input type="radio" name="ucast" value="Ne"> Bohužel nemůžu</label>
+        </fieldset>
+
+        <div class="if-yes">
+          <label>Počet osob (včetně vás)
+            <input type="number" name="pocet_osob" min="1" max="10" value="1">
+          </label>
+          <label>Z toho dětí
+            <input type="number" name="pocet_deti" min="0" max="10" value="0">
+          </label>
+          <fieldset>
+            <legend>Potřebujete ubytování?</legend>
+            <label class="radio"><input type="radio" name="ubytovani" value="Ano"> Ano</label>
+            <label class="radio"><input type="radio" name="ubytovani" value="Ne" checked> Ne</label>
+          </fieldset>
+          <label>Stravovací omezení (vegetarián, alergie…)
+            <input type="text" name="strava">
+          </label>
+        </div>
+
+        <label>Vzkaz pro nás
+          <textarea name="vzkaz" rows="3"></textarea>
+        </label>
+
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+        <button type="submit" class="btn">Odeslat</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+
+    <!-- ===================== KONTAKT ===================== -->
+    <section class="section alt contact">
+      <h2>Kontakt</h2>
+      <div class="divider"><span>✦</span></div>
+      <!-- ✏️ UPRAV: kontakty -->
+      <div class="grid-3">
+        <div><h3>Nevěsta</h3><p><a href="tel:+420600000000">+420 600 000 000</a></p></div>
+        <div><h3>Ženich</h3><p><a href="tel:+420600000001">+420 600 000 001</a></p></div>
+        <div><h3>Svědek / koordinátor</h3><p><a href="tel:+420600000002">+420 600 000 002</a></p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <!-- ✏️ UPRAV -->
+    <p>Karolína &amp; Jaroslav · 31. 7. 2027</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
