@@ -22,6 +22,7 @@
       <li><a href="#misto">Místo</a></li>
       <li><a href="#ubytovani">Ubytování</a></li>
       <li><a href="#info">Info</a></li>
+      <li><a href="#otazky">Otázky</a></li>
       <li><a href="#rsvp" class="nav-cta">Potvrdit účast</a></li>
     </ul>
   </nav>
@@ -58,6 +59,10 @@
         kde přespat a co si vzít na sebe.
       </p>
       <!-- ✏️ UPRAV: termín pro potvrzení -->
+      <!-- FOTKA: nahraj na GitHub soubor foto-my.jpg (dokud tam není, nic se nezobrazí) -->
+      <figure class="photo photo-couple">
+        <img src="foto-my.jpg" alt="Karolína a Jaroslav" loading="lazy" onerror="this.closest('figure').remove()">
+      </figure>
       <p class="note">Prosíme o potvrzení účasti do <strong>konce března 2027</strong>.</p>
     </section>
 
@@ -67,12 +72,12 @@
       <div class="divider"><span>✦</span></div>
       <!-- ✏️ UPRAV: časy a body programu (řádky můžeš přidávat i mazat) -->
       <ol class="timeline">
-        <li><time>11:30</time><div><h3>Příjezd hostů</h3><p>Prosíme, dorazte nejpozději do 11:30.</p></div></li>
+        <li><time></time><div><h3>Příjezd hostů</h3><p>Dorazte prosím mezi 10:30 a 12:00.</p></div></li>
         <li><time>13:00</time><div><h3>Obřad</h3><p>Venku u stodoly (za deště uvnitř).</p></div></li>
-        <li><time>14:45</time><div><h3>Gratulace a společné focení</h3><p></p></div></li>
-        <li><time>16:00</time><div><h3>Svatební hostina</h3><p>Ve stodole.</p></div></li>
-        <li><time>18:00</time><div><h3>Krájení dortu a první tanec</h3><p></p></div></li>
-        <li><time>19:00</time><div><h3>Volná zábava</h3><p>Hudba, tanec a raut až do rána.</p></div></li>
+        <li><time></time><div><h3>Gratulace a společné focení</h3><p></p></div></li>
+        <li><time></time><div><h3>Svatební hostina</h3><p>Ve stodole.</p></div></li>
+        <li><time></time><div><h3>Krájení dortu a první tanec</h3><p></p></div></li>
+        <li><time></time><div><h3>Volná zábava</h3><p>Hudba, tanec a raut až do rána.</p></div></li>
       </ol>
     </section>
 
@@ -93,6 +98,10 @@
             loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
+      <!-- FOTKA: nahraj na GitHub soubor foto-stodola.jpg (dokud tam není, nic se nezobrazí) -->
+      <figure class="photo photo-venue">
+        <img src="foto-stodola.jpg" alt="Stodola Borohrádek" loading="lazy" onerror="this.closest('figure').remove()">
+      </figure>
     </section>
 
     <!-- ===================== UBYTOVÁNÍ ===================== -->
@@ -110,7 +119,7 @@
       <h2>Praktické informace</h2>
       <div class="divider"><span>✦</span></div>
       <!-- ✏️ UPRAV: texty -->
-      <div class="grid-3">
+      <div class="grid-2 grid-2x2">
         <div class="card">
           <h3>Děti</h3>
           <p>Svatbu bychom rádi oslavili hlavně v dospělé společnosti, proto vás prosíme, abyste děti nechali doma. Pokud by to pro vás byl problém, ozvěte se nám a domluvíme se.</p>
@@ -118,6 +127,18 @@
         <div class="card">
           <h3>Dress code</h3>
           <p>Budeme rádi, když s námi celý den – od obřadu až po poslední tanec – zůstanete ve společenském oblečení. Svatba je laděná do pastelových tónů, a pokud se k nim chcete přidat, budeme moc rádi.</p>
+          <!-- ✏️ UPRAV: barvy palety (název a kód barvy) -->
+          <ul class="palette">
+            <li><span style="background:#EBCFCB"></span>Pudrová růžová</li>
+            <li><span style="background:#D9B2AE"></span>Starorůžová</li>
+            <li><span style="background:#F3EAD8"></span>Krémová</li>
+            <li><span style="background:#C9D3BC"></span>Šalvějová</li>
+            <li><span style="background:#B4B99A"></span>Světle olivová</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Jídlo</h3>
+          <p>Oběd bude až po obřadu, proto doporučujeme se ráno pořádně nasnídat. Pak už vám slibujeme, že až do rána hlady trpět nebudete.</p>
         </div>
         <div class="card">
           <h3>Dary</h3>
@@ -126,8 +147,78 @@
       </div>
     </section>
 
+    <!-- ===================== OTÁZKY A ODPOVĚDI ===================== -->
+    <!-- ✏️ UPRAV: otázky můžeš přidávat i mazat – každá je jeden blok <details>…</details>.
+         Odpovědi označené ZKONTROLUJ jsou odhad – ověř je. -->
+    <section id="otazky" class="section">
+      <h2>Otázky a odpovědi</h2>
+      <div class="divider"><span>✦</span></div>
+      <div class="faq">
+        <details>
+          <summary>Do kdy máme potvrdit účast?</summary>
+          <p>Prosíme nejpozději do konce března 2027 přes <a href="#rsvp">formulář níže</a>. Stačí jedna odpověď za celou pozvánku – a v ní nám rovnou dejte vědět i o přespání a dietách.</p>
+        </details>
+        <details>
+          <summary>Můžeme odpověď později změnit?</summary>
+          <p>Ano. Stačí formulář vyplnit znovu se stejným e-mailem nebo telefonem – platí ta poslední odpověď.</p>
+        </details>
+        <details>
+          <summary>Můžu přijít s doprovodem?</summary>
+          <p>Pozvánka platí pro ty, kdo jsou na ní uvedení. Pokud si nejste jistí, ozvěte se nám prosím osobně.</p>
+        </details>
+        <details>
+          <summary>A co děti?</summary>
+          <p>Víme, že je to citlivé téma. Svatbu bychom rádi oslavili hlavně v dospělé společnosti – ne že bychom děti neměli rádi, jen si tenhle den chceme užít naplno a bez starostí, a věříme, že vy si ho tak užijete taky. Pokud nevíte, jak to ve vaší situaci vyřešit, ozvěte se nám a domluvíme se.</p>
+        </details>
+        <details>
+          <summary>V kolik máme dorazit?</summary>
+          <p>Dorazte prosím mezi 10:30 a 12:00. Obřad začíná ve 13:00.</p>
+        </details>
+        <details>
+          <summary>Jaké bude počasí?</summary>
+          <p>Konec července, takže doufáme v krásné léto! Klobouky, slamáky a sluneční brýle s sebou. Večer se ale může ochladit, proto se hodí i sako, šátek nebo lehká bunda.</p>
+        </details>
+        <!-- ✏️ ZKONTROLUJ: ověř, jestli to tak platí -->
+        <details>
+          <summary>Je svatba venku, nebo uvnitř?</summary>
+          <p>Obřad plánujeme venku u stodoly, hostina a zábava budou ve stodole. Když nebude přát počasí, přesuneme se dovnitř.</p>
+        </details>
+        <details>
+          <summary>Co si vzít na sebe?</summary>
+          <p>Společenské, elegantní oblečení přizpůsobené létu – letní šaty, obleky, klidně i něco extra. Budeme rádi, když ve slavnostním vydržíte celý den, od obřadu až po poslední tanec. Svatba je laděná do pastelových tónů, a pokud se k nim chcete přidat, budeme moc rádi.</p>
+        </details>
+        <!-- ✏️ ZKONTROLUJ: ověř, že je obřad na trávě -->
+        <details>
+          <summary>Jaké boty?</summary>
+          <p>Cokoli, co se hodí k šatům a oblekům. Dámy ale upozorňujeme, že jehlové podpatky se do trávy boří – hodí se širší podpatek, případně pohodlné boty na přezutí.</p>
+        </details>
+        <details>
+          <summary>Dá se tam zaparkovat?</summary>
+          <p>Ano, přímo u stodoly. Budeme ale rádi, když se zkusíte poskládat do aut, ať parkoviště nezahltíme.</p>
+        </details>
+        <!-- ✏️ ZKONTROLUJ: ověř s místem -->
+        <details>
+          <summary>Je to bezbariérové?</summary>
+          <p>Pokud budete bezbariérový přístup potřebovat, dejte nám prosím vědět předem a všechno připravíme.</p>
+        </details>
+        <details>
+          <summary>Kde budeme spát?</summary>
+          <p>Přímo v areálu je ubytování pro většinu hostů. Pokud kapacita nebude stačit, zajistíme vám ubytování v okolí. Ve formuláři nám dejte vědět, jestli chcete přespat a kolik vás bude.</p>
+        </details>
+        <!-- ✏️ ZKONTROLUJ: doplň, jestli bude po příjezdu občerstvení -->
+        <details>
+          <summary>Jak to bude s jídlem?</summary>
+          <p>Obřad je ve 13:00, oběd bude až po něm, takže doporučujeme se pořádně nasnídat. 🙂 Pak už vám ale můžeme slíbit, že až do rána hlady trpět nebudete. Pokud máte dietu nebo alergii, napište nám ji do formuláře.</p>
+        </details>
+        <details>
+          <summary>Co vám máme dát jako dar?</summary>
+          <p>Největším darem je pro nás vaše přítomnost. Pokud nás přesto chcete obdarovat, budeme rádi za příspěvek na svatební cestu.</p>
+        </details>
+      </div>
+    </section>
+
     <!-- ===================== RSVP ===================== -->
-    <section id="rsvp" class="section">
+    <section id="rsvp" class="section alt">
       <h2>Potvrzení účasti</h2>
       <div class="divider"><span>✦</span></div>
       <p class="lead">Dejte nám prosím vědět do konce března 2027. Stačí jedna odpověď za celou pozvánku.</p>
@@ -143,22 +234,35 @@
           <small class="hint">Chcete odpověď později změnit? Vyplňte formulář znovu se stejným kontaktem.</small>
         </label>
 
+        <label>Za kolik osob formulář vyplňujete?
+          <input type="number" name="pocet_osob" min="1" max="10" value="1" required>
+          <small class="hint">Včetně vás – všichni, kdo jsou na pozvánce.</small>
+        </label>
+
         <fieldset>
-          <legend>Přijdete?</legend>
-          <label class="radio"><input type="radio" name="ucast" value="Ano" required> Ano, přijdeme</label>
+          <legend>Přijedete?</legend>
+          <label class="radio"><input type="radio" name="ucast" value="Ano" required> Ano, přijedeme</label>
           <label class="radio"><input type="radio" name="ucast" value="Ne"> Bohužel nemůžeme</label>
         </fieldset>
 
         <div data-show-if="ucast=Ano">
-          <label>Kolik vás přijde?
-            <input type="number" name="pocet_osob" min="1" max="10" value="1" required>
-          </label>
-          <label>Jména všech, kteří přijdou
+          <label>Jména všech, kteří přijedou
             <textarea name="jmena_hostu" rows="2" placeholder="např. Petr Novák, Jana Nováková"></textarea>
           </label>
 
           <fieldset>
-            <legend>Chcete po svatbě přespat v areálu?</legend>
+            <legend>Máte nějakou dietu nebo stravovací omezení?</legend>
+            <label class="radio"><input type="radio" name="dieta" value="Ano" required> Ano</label>
+            <label class="radio"><input type="radio" name="dieta" value="Ne"> Ne</label>
+          </fieldset>
+          <div data-show-if="dieta=Ano">
+            <label>Jakou? (a pro koho, pokud to není pro všechny)
+              <input type="text" name="strava" required placeholder="např. Jana – vegetariánka, Petr – bez lepku">
+            </label>
+          </div>
+
+          <fieldset>
+            <legend>Chcete po svatbě přespat?</legend>
             <label class="radio"><input type="radio" name="ubytovani" value="Ano" required> Ano</label>
             <label class="radio"><input type="radio" name="ubytovani" value="Ne"> Ne, pojedeme domů</label>
           </fieldset>
@@ -174,9 +278,6 @@
             </fieldset>
           </div>
 
-          <label>Stravovací omezení (vegetarián, alergie…)
-            <input type="text" name="strava">
-          </label>
         </div>
 
         <label>Vzkaz pro nás
