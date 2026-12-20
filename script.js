@@ -23,20 +23,30 @@ function tick() {
 tick();
 setInterval(tick, 30000);
 
-// RSVP: skrýt detaily, když host nepřijde
+// RSVP: zobrazit jen otázky, které dávají smysl (data-show-if="pole=hodnota").
+// Skrytá pole se vypnou – neodesílají se a nejsou povinná.
 const form = document.querySelector(".rsvp");
-const ifYes = form.querySelector(".if-yes");
-form.querySelectorAll('input[name="ucast"]').forEach(r =>
-  r.addEventListener("change", () => ifYes.classList.toggle("hidden", r.value === "Ne" && r.checked))
-);
+const conditional = [...form.querySelectorAll("[data-show-if]")];
+function updateVisibility() {
+  conditional.forEach(el => {
+    const [name, value] = el.dataset.showIf.split("=");
+    const parentHidden = el.parentElement.closest("[data-show-if]")?.hidden;
+    const checked = form.querySelector(`[name="${name}"]:checked`);
+    const show = !parentHidden && checked?.value === value;
+    el.hidden = !show;
+    el.querySelectorAll("input, textarea, select").forEach(i => (i.disabled = !show));
+  });
+}
+form.addEventListener("change", updateVisibility);
+updateVisibility();
 
 // RSVP: odeslání přes Formspree bez opuštění stránky
 const status = form.querySelector(".form-status");
 form.addEventListener("submit", async e => {
   e.preventDefault();
-  if (form.action.includes("VAS_FORMSPREE_ID")) {
+  if (form.action.includes("VLOZ_URL_SKRIPTU")) {
     status.className = "form-status err";
-    status.textContent = "Formulář ještě není napojený (chybí Formspree ID).";
+    status.textContent = "Formulář ještě není napojený (chybí URL skriptu).";
     return;
   }
   const btn = form.querySelector("button");
@@ -44,14 +54,15 @@ form.addEventListener("submit", async e => {
   status.className = "form-status";
   status.textContent = "Odesílám…";
   try {
+    // URLSearchParams = "jednoduchý" požadavek, který Google Apps Script přijme bez CORS potíží
     const res = await fetch(form.action, {
       method: "POST",
-      body: new FormData(form),
-      headers: { Accept: "application/json" },
+      body: new URLSearchParams(new FormData(form)),
     });
-    if (!res.ok) throw new Error();
+    const data = await res.json();
+    if (!res.ok || !data.ok) throw new Error();
     form.reset();
-    ifYes.classList.remove("hidden");
+    updateVisibility();
     status.className = "form-status ok";
     status.textContent = "Děkujeme! Vaše odpověď dorazila. 💚";
   } catch {

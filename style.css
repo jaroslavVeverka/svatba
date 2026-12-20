@@ -132,9 +132,10 @@ h3 { font-size: 1.5rem; margin-bottom: .4rem; }
 .rsvp legend { font-size: .92rem; margin-bottom: .3rem; }
 .rsvp label.radio { flex-direction: row; align-items: center; gap: .55rem; }
 .rsvp input[type=radio] { accent-color: var(--accent); }
-.rsvp .if-yes { display: flex; flex-direction: column; gap: 1.1rem; }
-.rsvp .if-yes.hidden { display: none; }
+.rsvp [data-show-if] { display: flex; flex-direction: column; gap: 1.1rem; }
+.rsvp [data-show-if][hidden] { display: none; }
 .rsvp button { align-self: center; margin-top: .5rem; }
+.rsvp .hint { color: var(--muted); font-size: .8rem; }
 .hp { position: absolute; left: -9999px; }
 .form-status { text-align: center; min-height: 1.5em; }
 .form-status.ok { color: var(--accent-dark); }
