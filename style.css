@@ -135,14 +135,15 @@ h3 { font-size: 1.5rem; margin-bottom: .4rem; }
   margin: 0 -14px; transition: transform .35s ease; position: relative;
 }
 .bubbles img:hover { transform: scale(1.06) rotate(-2deg); z-index: 2; }
-.bubbles .b1 { width: 190px; transform: translateY(18px); }
-.bubbles .b2 { width: 240px; z-index: 1; }
-.bubbles .b3 { width: 170px; transform: translateY(-22px); }
-.bubbles .b4 { width: 210px; transform: translateY(12px); }
+.bubbles .b1 { width: 180px; transform: translateY(18px); }
+.bubbles .b2 { width: 230px; z-index: 1; }
+.bubbles .b3 { width: 200px; transform: translateY(-20px); }
+.bubbles .b4 { width: 220px; transform: translateY(14px); z-index: 1; }
+.bubbles .b5 { width: 175px; transform: translateY(-10px); }
 @media (max-width: 700px) {
   .bubbles img { margin: 0 -10px; }
-  .bubbles .b1 { width: 120px; } .bubbles .b2 { width: 150px; }
-  .bubbles .b3 { width: 110px; } .bubbles .b4 { width: 130px; }
+  .bubbles .b1 { width: 118px; } .bubbles .b2 { width: 145px; }
+  .bubbles .b3 { width: 125px; } .bubbles .b4 { width: 135px; } .bubbles .b5 { width: 115px; }
 }
 
 /* ---------- Program ---------- */
